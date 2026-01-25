@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_08_Add_Skills</name>
+   <tag>Add_Function,Regression</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0648036f-dae9-4a22-a049-2a17cc36374c</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_10_Add_Job_Categories</name>
+   <tag>Add_Function,Regression</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7df0eef3-93f5-476d-8a95-6dc52270973e</testCaseGuid>
+</TestCaseEntity>

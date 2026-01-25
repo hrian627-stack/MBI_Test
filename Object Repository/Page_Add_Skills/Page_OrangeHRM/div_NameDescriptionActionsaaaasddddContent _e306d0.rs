@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_NameDescriptionActionsaaaasddddContent _e306d0</name>
+   <tag></tag>
+   <elementGuidId>6322bfdf-c9a1-4c06-8824-93b2b313f0f0</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='app']/div/div[2]/div[2]/div/div/div[3]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.orangehrm-container</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>.orangehrm-container</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>2eab9735-e4e3-4b5e-8783-9531fe230047</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>orangehrm-container</value>
+      <webElementGuid>9c279bed-b10a-4957-917e-14ad1702856e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>NameDescriptionActionsaaaasddddContent CreationMarketing SkillCopywritingMarketing SkillG SuiteProductivity ToolsGoogle AnalyticsMarketing SkillJavaProgramming LanguageJavaScriptProgramming LanguageJIRAProject Management ToolsOffice SuiteProductivity ToolsPerlProgramming LanguagePhotoshopGraphic DesignPHPProgramming LanguagePythonProgramming LanguageReact NativeProgramming LanguageRubyProgramming LanguageSearch Engine Optimization (SEO)Marketing SkillSeleniumwebdriverSQLProgramming LanguageSwiftProgramming LanguageTrelloProject Management ToolsUI/UX DesignGraphic DesignWireframingGraphic Design</value>
+      <webElementGuid>f8005a7d-5127-4387-9cd5-040905ee0843</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;app&quot;)/div[@class=&quot;oxd-layout orangehrm-upgrade-layout&quot;]/div[@class=&quot;oxd-layout-container&quot;]/div[@class=&quot;oxd-layout-context&quot;]/div[@class=&quot;orangehrm-background-container&quot;]/div[@class=&quot;orangehrm-paper-container&quot;]/div[@class=&quot;orangehrm-container&quot;]</value>
+      <webElementGuid>7bcbb4a9-7c47-45d4-8729-f1b5519be55d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='app']/div/div[2]/div[2]/div/div/div[3]</value>
+      <webElementGuid>685dc3d0-6228-4cd7-8561-be2ffd19466b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/div[3]</value>
+      <webElementGuid>b2c8bfd9-8b1b-496d-a65e-7e8793f9d4cc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'NameDescriptionActionsaaaasddddContent CreationMarketing SkillCopywritingMarketing SkillG SuiteProductivity ToolsGoogle AnalyticsMarketing SkillJavaProgramming LanguageJavaScriptProgramming LanguageJIRAProject Management ToolsOffice SuiteProductivity ToolsPerlProgramming LanguagePhotoshopGraphic DesignPHPProgramming LanguagePythonProgramming LanguageReact NativeProgramming LanguageRubyProgramming LanguageSearch Engine Optimization (SEO)Marketing SkillSeleniumwebdriverSQLProgramming LanguageSwiftProgramming LanguageTrelloProject Management ToolsUI/UX DesignGraphic DesignWireframingGraphic Design' or . = 'NameDescriptionActionsaaaasddddContent CreationMarketing SkillCopywritingMarketing SkillG SuiteProductivity ToolsGoogle AnalyticsMarketing SkillJavaProgramming LanguageJavaScriptProgramming LanguageJIRAProject Management ToolsOffice SuiteProductivity ToolsPerlProgramming LanguagePhotoshopGraphic DesignPHPProgramming LanguagePythonProgramming LanguageReact NativeProgramming LanguageRubyProgramming LanguageSearch Engine Optimization (SEO)Marketing SkillSeleniumwebdriverSQLProgramming LanguageSwiftProgramming LanguageTrelloProject Management ToolsUI/UX DesignGraphic DesignWireframingGraphic Design')]</value>
+      <webElementGuid>9fb4e42f-6385-4da2-9420-c2477b149f43</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

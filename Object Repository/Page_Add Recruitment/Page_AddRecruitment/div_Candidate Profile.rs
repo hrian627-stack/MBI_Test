@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Candidate Profile</name>
+   <tag></tag>
+   <elementGuidId>0096dedd-ec90-4242-8ded-32f94dadb5ae</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='app']/div/div[2]/div[2]/div[2]/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.orangehrm-background-container > div.orangehrm-card-container</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Candidate ProfileEditFull NameJob VacancySenior QA LeadEmailContact NumberResume&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>226b6333-7c2a-4921-9dbb-4828362eec99</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>orangehrm-card-container</value>
+      <webElementGuid>68fd76b5-d57a-4ab2-a414-7fa1a6cc904b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Candidate ProfileEditFull NameJob VacancySenior QA LeadEmailContact NumberResumeBrowseNo file selectedAccepts .docx, .doc, .odt, .pdf, .rtf, .txt up to 1MBKeywordsDate of ApplicationNotesConsent to keep data</value>
+      <webElementGuid>eabf5a46-4e4d-4183-97f3-c52662fc32bf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;app&quot;)/div[@class=&quot;oxd-layout orangehrm-upgrade-layout&quot;]/div[@class=&quot;oxd-layout-container&quot;]/div[@class=&quot;oxd-layout-context&quot;]/div[@class=&quot;orangehrm-background-container&quot;]/div[@class=&quot;orangehrm-card-container&quot;]</value>
+      <webElementGuid>2f519580-8a2f-4622-b3d0-95806fa82ab8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='app']/div/div[2]/div[2]/div[2]/div</value>
+      <webElementGuid>6873e31d-0244-4664-b2c5-a7bdc320e526</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/div[2]/div</value>
+      <webElementGuid>c7d20ba0-8767-4324-84ab-1ea00e2d4c68</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Candidate ProfileEditFull NameJob VacancySenior QA LeadEmailContact NumberResumeBrowseNo file selectedAccepts .docx, .doc, .odt, .pdf, .rtf, .txt up to 1MBKeywordsDate of ApplicationNotesConsent to keep data' or . = 'Candidate ProfileEditFull NameJob VacancySenior QA LeadEmailContact NumberResumeBrowseNo file selectedAccepts .docx, .doc, .odt, .pdf, .rtf, .txt up to 1MBKeywordsDate of ApplicationNotesConsent to keep data')]</value>
+      <webElementGuid>4929e849-1727-40a0-9756-c39a4679b210</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

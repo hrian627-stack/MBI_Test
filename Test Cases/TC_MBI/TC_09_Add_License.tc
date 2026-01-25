@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_09_Add_License</name>
+   <tag>Add_Function,Regression</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>510c9a82-4869-4401-a2bf-8201aaa60edb</testCaseGuid>
+</TestCaseEntity>

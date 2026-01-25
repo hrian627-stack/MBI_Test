@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_02_Admin</name>
+   <tag>Sanity,Regression</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5176a859-b8e9-427d-896f-74b3b122a3d0</testCaseGuid>
+</TestCaseEntity>

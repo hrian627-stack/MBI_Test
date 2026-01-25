@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_06_Add_Pay_Grades</name>
+   <tag>Add_Function,Regression</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6103fcdf-5ab9-49f3-8419-12d4a37ca5ad</testCaseGuid>
+</TestCaseEntity>

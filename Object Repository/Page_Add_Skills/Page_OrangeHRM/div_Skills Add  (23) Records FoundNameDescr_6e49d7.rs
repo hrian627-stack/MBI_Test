@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Skills Add  (23) Records FoundNameDescr_6e49d7</name>
+   <tag></tag>
+   <elementGuidId>8f50e695-2113-4c0f-8a98-fb2d94ca9df6</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='app']/div/div[2]/div[2]/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.orangehrm-background-container</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#app div >> internal:has-text=&quot;Skills Add (23) Records FoundNameDescriptionActionsaaaasddddContent CreationMark&quot;i >> nth=3</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>bc3b64ae-38dc-46e8-b7f1-e61961a0095e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>orangehrm-background-container</value>
+      <webElementGuid>df8b22a7-9cf0-4166-bd5b-3499540fe3a5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Skills Add  (23) Records FoundNameDescriptionActionsaaaasddddContent CreationMarketing SkillCopywritingMarketing SkillG SuiteProductivity ToolsGoogle AnalyticsMarketing SkillJavaProgramming LanguageJavaScriptProgramming LanguageJIRAProject Management ToolsOffice SuiteProductivity ToolsPerlProgramming LanguagePhotoshopGraphic DesignPHPProgramming LanguagePythonProgramming LanguageReact NativeProgramming LanguageRubyProgramming LanguageSearch Engine Optimization (SEO)Marketing SkillSeleniumwebdriverSQLProgramming LanguageSwiftProgramming LanguagetestertesterrrTrelloProject Management ToolsUI/UX DesignGraphic DesignWireframingGraphic Design</value>
+      <webElementGuid>9bb4193b-784b-4f89-b37b-fc84795058e9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;app&quot;)/div[@class=&quot;oxd-layout orangehrm-upgrade-layout&quot;]/div[@class=&quot;oxd-layout-container&quot;]/div[@class=&quot;oxd-layout-context&quot;]/div[@class=&quot;orangehrm-background-container&quot;]</value>
+      <webElementGuid>4a5bdf22-6685-43c7-b70d-e71ae30d000e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='app']/div/div[2]/div[2]/div</value>
+      <webElementGuid>e3f7a414-cda2-43a1-b716-eb8aff1d5342</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='More'])[1]/following::div[5]</value>
+      <webElementGuid>2ee2b78b-5e2b-417f-b1e3-2d4ae57be3e7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Qualifications'])[1]/following::div[5]</value>
+      <webElementGuid>8da225e8-7c63-4bda-8627-b7d33598a9b4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/div</value>
+      <webElementGuid>d65e4007-eba6-4b17-8f6b-a2994c45a0da</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Skills Add  (23) Records FoundNameDescriptionActionsaaaasddddContent CreationMarketing SkillCopywritingMarketing SkillG SuiteProductivity ToolsGoogle AnalyticsMarketing SkillJavaProgramming LanguageJavaScriptProgramming LanguageJIRAProject Management ToolsOffice SuiteProductivity ToolsPerlProgramming LanguagePhotoshopGraphic DesignPHPProgramming LanguagePythonProgramming LanguageReact NativeProgramming LanguageRubyProgramming LanguageSearch Engine Optimization (SEO)Marketing SkillSeleniumwebdriverSQLProgramming LanguageSwiftProgramming LanguagetestertesterrrTrelloProject Management ToolsUI/UX DesignGraphic DesignWireframingGraphic Design' or . = 'Skills Add  (23) Records FoundNameDescriptionActionsaaaasddddContent CreationMarketing SkillCopywritingMarketing SkillG SuiteProductivity ToolsGoogle AnalyticsMarketing SkillJavaProgramming LanguageJavaScriptProgramming LanguageJIRAProject Management ToolsOffice SuiteProductivity ToolsPerlProgramming LanguagePhotoshopGraphic DesignPHPProgramming LanguagePythonProgramming LanguageReact NativeProgramming LanguageRubyProgramming LanguageSearch Engine Optimization (SEO)Marketing SkillSeleniumwebdriverSQLProgramming LanguageSwiftProgramming LanguagetestertesterrrTrelloProject Management ToolsUI/UX DesignGraphic DesignWireframingGraphic Design')]</value>
+      <webElementGuid>b1f86511-d38a-436f-a24c-322822075202</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

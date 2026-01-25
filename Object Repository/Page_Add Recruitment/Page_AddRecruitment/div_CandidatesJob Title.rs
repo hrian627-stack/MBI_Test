@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_CandidatesJob Title</name>
+   <tag></tag>
+   <elementGuidId>d0c3f86e-eb22-4d20-828a-d04040a423f5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='app']/div/div[2]/div[2]/div/div
+/html/body/div/div[1]/div[2]/div[2]/div[2]/div/form/div[2]/div/div/div/div[2]/div/div/div[1]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.oxd-table-filter</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;CandidatesJob Title-- Select --Vacancy-- Select --Hiring Manager-- Select --Stat&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>496ebbb4-7d18-4898-9636-630854087cef</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>oxd-table-filter</value>
+      <webElementGuid>c6e0c04b-560e-4b65-a5e3-2a3a0be75749</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>CandidatesJob Title-- Select --Vacancy-- Select --Hiring Manager-- Select --Status-- Select --Candidate NameKeywordsDate of Application Method of Application-- Select -- Reset  Search </value>
+      <webElementGuid>b2cb6a79-214b-48cc-b88a-b7b5228cac88</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;app&quot;)/div[@class=&quot;oxd-layout orangehrm-upgrade-layout&quot;]/div[@class=&quot;oxd-layout-container&quot;]/div[@class=&quot;oxd-layout-context&quot;]/div[@class=&quot;orangehrm-candidate-page&quot;]/div[@class=&quot;oxd-table-filter&quot;]</value>
+      <webElementGuid>32535c32-3181-44f2-b5b1-6270cddcd9cc</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='app']/div/div[2]/div[2]/div/div</value>
+      <webElementGuid>6912bf63-9dd1-4ad9-8c1c-53fabdbc8cca</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/div/div</value>
+      <webElementGuid>67a6df09-6fa2-4366-8860-8ab29804b8af</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'CandidatesJob Title-- Select --Vacancy-- Select --Hiring Manager-- Select --Status-- Select --Candidate NameKeywordsDate of Application Method of Application-- Select -- Reset  Search ' or . = 'CandidatesJob Title-- Select --Vacancy-- Select --Hiring Manager-- Select --Status-- Select --Candidate NameKeywordsDate of Application Method of Application-- Select -- Reset  Search ')]</value>
+      <webElementGuid>ece55a27-1d73-4a9c-9f3a-d4a1024db973</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_NameActionsCertified Digital Marketing _6c157f</name>
+   <tag></tag>
+   <elementGuidId>2408e84e-672c-40ea-9e12-eefcd9b70794</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='app']/div/div[2]/div[2]/div/div/div[3]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.orangehrm-container</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>.orangehrm-container</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>bed5ac0e-e1ce-42b7-a5f8-ffe8bede23e1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>orangehrm-container</value>
+      <webElementGuid>f32a0598-eeac-4794-baca-8c395868c84c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>NameActionsCertified Digital Marketing Professional (CDMP)Certified Information Security Manager (CISM)Cisco Certified Network Associate (CCNA)Cisco Certified Network Professional (CCNP)dfgdfgMicrosoft Certified Systems Engineer (MCSE)PMI Agile Certified Practitioner (PMI-ACP)</value>
+      <webElementGuid>4858c75a-5256-4439-b0fd-1db2acf1cddd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;app&quot;)/div[@class=&quot;oxd-layout orangehrm-upgrade-layout&quot;]/div[@class=&quot;oxd-layout-container&quot;]/div[@class=&quot;oxd-layout-context&quot;]/div[@class=&quot;orangehrm-background-container&quot;]/div[@class=&quot;orangehrm-paper-container&quot;]/div[@class=&quot;orangehrm-container&quot;]</value>
+      <webElementGuid>daa21d67-7afd-4c6e-b9fd-3199446526fa</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='app']/div/div[2]/div[2]/div/div/div[3]</value>
+      <webElementGuid>29a54bab-c992-46a6-89af-bb3266e17119</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/div[3]</value>
+      <webElementGuid>0d185bee-e4fd-4c8d-af24-354db98a1939</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'NameActionsCertified Digital Marketing Professional (CDMP)Certified Information Security Manager (CISM)Cisco Certified Network Associate (CCNA)Cisco Certified Network Professional (CCNP)dfgdfgMicrosoft Certified Systems Engineer (MCSE)PMI Agile Certified Practitioner (PMI-ACP)' or . = 'NameActionsCertified Digital Marketing Professional (CDMP)Certified Information Security Manager (CISM)Cisco Certified Network Associate (CCNA)Cisco Certified Network Professional (CCNP)dfgdfgMicrosoft Certified Systems Engineer (MCSE)PMI Agile Certified Practitioner (PMI-ACP)')]</value>
+      <webElementGuid>4a0d058e-922c-4844-9b93-a772d7266dda</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

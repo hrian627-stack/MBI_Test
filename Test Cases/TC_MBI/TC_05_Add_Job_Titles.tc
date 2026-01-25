@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_05_Add_Job_Titles</name>
+   <tag>Add_Function,Regression</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>eb494d40-1e64-487f-bd13-9528455cfd38</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Edit Pay GradeName  Required Cancel  Sa_d4ec96</name>
+   <tag></tag>
+   <elementGuidId>358818de-f36d-4431-b097-8ec6f21283da</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='app']/div/div[2]/div[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.oxd-layout-context</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Edit Pay GradeName * Required Cancel Save Add CurrencyCurrencyBRL - Brazilian Re&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>625a79c5-7606-4582-9095-d61e0a9b4d0d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>oxd-layout-context</value>
+      <webElementGuid>d4c8fe9b-2ee3-44de-95f4-af586b9d2c30</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Edit Pay GradeName * Required Cancel  Save Add CurrencyCurrencyBRL - Brazilian RealMinimum SalaryMaximum Salary * Required Cancel  Save Currencies Add No Records FoundCurrencyMinimum SalaryMaximum SalaryActions</value>
+      <webElementGuid>750e47cb-284e-4c52-99a9-2037797fd317</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;app&quot;)/div[@class=&quot;oxd-layout orangehrm-upgrade-layout&quot;]/div[@class=&quot;oxd-layout-container&quot;]/div[@class=&quot;oxd-layout-context&quot;]</value>
+      <webElementGuid>a646bbf2-85e7-426b-91c5-66aa4f3fcf48</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='app']/div/div[2]/div[2]</value>
+      <webElementGuid>a21db720-c7e7-44df-a1fb-d2ce501b27a8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='More'])[1]/following::div[4]</value>
+      <webElementGuid>2abe8973-e27c-472b-9983-93ab33562240</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Qualifications'])[1]/following::div[4]</value>
+      <webElementGuid>9d516a96-39a0-4811-b631-95e44b8911b3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]</value>
+      <webElementGuid>8416676b-2ef7-4b23-95ec-51464f2489b7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Edit Pay GradeName * Required Cancel  Save Add CurrencyCurrencyBRL - Brazilian RealMinimum SalaryMaximum Salary * Required Cancel  Save Currencies Add No Records FoundCurrencyMinimum SalaryMaximum SalaryActions' or . = 'Edit Pay GradeName * Required Cancel  Save Add CurrencyCurrencyBRL - Brazilian RealMinimum SalaryMaximum Salary * Required Cancel  Save Currencies Add No Records FoundCurrencyMinimum SalaryMaximum SalaryActions')]</value>
+      <webElementGuid>205fcc18-84e0-4405-bea3-5cd5c6a11210</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
