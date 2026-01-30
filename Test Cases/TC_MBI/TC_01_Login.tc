@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
-   <description>Login Test Case</description>
+   <description>Login Test Case Test edit and Pull</description>
    <name>TC_01_Login</name>
    <tag>Sanity,Add_Function,Regression</tag>
    <comment></comment>
